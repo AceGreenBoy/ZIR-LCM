@@ -14,7 +14,7 @@
             <h2 style="margin-top:0">1. Підключення</h2>
             <p class="muted">Під'єднайте прилад через USB-UART адаптер (CH340, CP210x, FTDI) і натисніть «Підключити»:
                 браузер запропонує обрати порт.
-                Працює в Chrome, Edge, Opera на комп'ютері, лише через HTTPS або localhost.</p>
+                Працює в Chrome, Edge, Opera на комп'ютері.</p>
             <div class="row">Швидкість: <select id="fl-baud">
                     <option value="115200">115200</option>
                     <option value="460800" selected>460800</option>
@@ -25,11 +25,7 @@
             <div id="fl-chip" hidden>
                 <p>Чип: <b id="fl-chip-desc"></b><br>MAC: <span class="mono" id="fl-chip-mac"></span></p>
             </div>
-            <p class="muted">Адаптер лише з TX/RX/GND не перезапускає чип сам: перед підключенням з'єднайте GPIO0 із
-                землею й увімкніть живлення
-                (або натисніть RESET), після підключення GPIO0 можна відпустити. Плата з DTR/RTS входить у завантажувач
-                сама.
-                Windows: потрібен драйвер WCH для CH340.</p>
+            <p class="muted">Адаптер, що має лише TX/RX/GND, не перезапускає мікросхему самостійно: перед підключенням з’єднайте GPIO0 із землею та увімкніть живлення (або натисніть RESET); після підключення GPIO0 можна від’єднати. Плата з DTR/RTS самостійно переходить у режим завантажувача. Windows: потрібен драйвер WCH для CH340.</p>
         </div>
         <div class="card">
             <h2 style="margin-top:0">2. Запис</h2>
